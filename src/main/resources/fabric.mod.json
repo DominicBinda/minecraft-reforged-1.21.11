@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraft-reforged",
+	"version": "${version}",
+	"name": "Minecraft: Reforged",
+	"description": "This is a Mod that revamps Minecraft",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://dom.net/",
+		"sources": "https://github.com/minecraft-reforged-template-1.21.11"
+	},
+	"license": "MIT",
+	"icon": "assets/minecraft-reforged/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.dom.minecraftreforged.MinecraftReforged"
+		],
+		"fabric-datagen": [
+			"net.dom.minecraftreforged.MinecraftReforgedDataGenerator"
+		],
+		"client": [
+			"net.dom.minecraftreforged.MinecraftReforgedClient"
+		]
+	},
+	"mixins": [
+		"minecraft-reforged.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
